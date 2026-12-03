@@ -8,58 +8,18 @@
     "dark": "#111111"
   },
   "navigation": {
-    "tabs": [
+    "groups": [
       {
-        "tab": "Overview",
-        "groups": [
-          {
-            "group": "Start here",
-            "pages": [
-              "index",
-              "overview/event-format",
-              "overview/faq"
-            ]
-          },
-          {
-            "group": "Before the event",
-            "pages": [
-              "overview/prepare",
-              "overview/announcements"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Developer Guide",
-        "groups": [
-          {
-            "group": "Build your agent",
-            "pages": [
-              "developer/index"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "API Reference",
-        "groups": [
-          {
-            "group": "Reference",
-            "pages": [
-              "api/index"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Championship",
-        "groups": [
-          {
-            "group": "The battle",
-            "pages": [
-              "championship/index"
-            ]
-          }
+        "group": "AgentWars",
+        "pages": [
+          "index",
+          "overview/event-format",
+          "overview/faq",
+          "overview/prepare",
+          "championship/index",
+          "developer/index",
+          "api/index",
+          "overview/announcements"
         ]
       }
     ]
