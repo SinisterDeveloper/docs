@@ -1,0 +1,18 @@
+/* Keep participant information readable on phones and desktops. */
+#content-area [data-as="p"],
+#content-area p,
+#content-area li,
+#content-area [data-component-part="accordion-button"],
+#content-area [data-component-part="accordion-content"],
+#content-area .callout .prose {
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+#content-area h1 {
+  line-height: 1.15;
+}
+
+#content-area h2 {
+  line-height: 1.3;
+}

@@ -1,55 +1,21 @@
-# Mintlify Starter Kit
+# AgentWars participant guide
 
-Use the starter kit to get your docs deployed and ready to customize.
+Mintlify documentation for AgentWars. The repository currently contains a pre-event guide and public placeholders for information that has not been confirmed.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+## Preview locally
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+Install Node.js, then run:
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
-
-## AI-assisted writing
-
-Set up your AI coding tool to work with Mintlify:
-
-```bash
-npx skills add https://mintlify.com/docs
+```sh
+npx mint dev
 ```
 
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
+Open the local URL printed by the command. To check for broken internal links, run `npx mint broken-links`.
 
-See the guides for [Claude Code](https://www.mintlify.com/docs/guides/claude-code), [Codex](https://www.mintlify.com/docs/guides/codex), [Cursor](https://www.mintlify.com/docs/guides/cursor), and [Devin Desktop](https://www.mintlify.com/docs/guides/devin-desktop) for tool-specific setup.
+## Before release
 
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
-npm i -g mint
-```
-
-Run the following command at the root of your documentation, where your `docs.json` is located:
-
-```
-mint dev
-```
-
-View your local preview at `http://localhost:3000`.
-
-## Publishing changes
-
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
-
-## Need help?
-
-### Troubleshooting
-
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
-
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+- Confirm the date, venue, phase times, registration link, contact details, team rules, and requirements with the organisers.
+- Add the confirmed tournament format, evaluation metrics, tie-breakers, penalties, prizes, and leaderboard link before the championship.
+- Add game rules, a working quickstart, connection instructions, and the actual API specification when they are ready.
+- Keep unrevealed game details out of any public repository or accessible preview. Hiding a page from navigation does not protect its contents. Use private storage and access-controlled previews until the reveal.
+- Changes pushed to the connected deployment branch can publish automatically. Review changes before pushing.
